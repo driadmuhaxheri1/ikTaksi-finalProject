@@ -1,0 +1,311 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #080B18;
+    color: #FFFFFF;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: #FFFFFF;
+}
+
+img {
+    max-width: 100%;
+}
+
+.section-container {
+    width: 85%;
+    margin: 0 auto;
+    padding: 70px 0;
+    border-radius: 20px;
+}
+
+.section-heading {
+    font-size: 34px;
+    margin-bottom: 18px;
+    color: #FFFFFF;
+}
+
+.section-small {
+    color: #A78BFA;
+    font-size: 14px;
+    margin-bottom: 12px;
+    letter-spacing: 1px;
+}
+
+.button-primary {
+    display: inline-block;
+    background-color: #7653E8;
+    color: #FFFFFF;
+    padding: 13px 27px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.button-primary:hover {
+    background-color: #151C32;
+}
+
+.button-secondary {
+    display: inline-block;
+    background-color: #151C32;
+    color: #FFFFFF;
+    padding: 13px 27px;
+    border: 1px solid #7653E8;
+    border-radius: 8px;
+}
+
+.button-secondary:hover {
+    background-color: #7653E8;
+}
+
+.navbar {
+    background-color: #0B0D14;
+    padding: 20px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid #252C48;
+}
+
+.logo {
+    color: #A78BFA;
+    font-size: 28px;
+    font-weight: bold;
+    padding-top: 12px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: #D6D7E5;
+    font-size: 15px;
+}
+
+.nav-links a:hover {
+    color: #A78BFA;
+}
+
+.nav-button {
+    background-color: #7653E8;
+    padding: 11px 23px;
+    border-radius: 8px;
+    color: #FFFFFF;
+}
+
+.nav-button:hover {
+    background-color: #8B70F5;
+    color: #FFFFFF;
+}
+
+.hero {
+    background-color: #101426;
+    padding: 110px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 45px;
+}
+
+.hero-content {
+    width: 55%;
+}
+
+.hero h1 {
+    font-size: 50px;
+    line-height: 1.2;
+    margin-bottom: 22px;
+}
+
+.hero p {
+    color: #B8BBD0;
+    margin-bottom: 28px;
+    font-size: 17px;
+}
+
+.hero-small {
+    color: #A78BFA;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.hero-buttons {
+    display: flex;
+    gap: 15px;
+    margin-top: 28px;
+}
+
+.services {
+    background-color: #101426;
+    padding: 75px 7%;
+}
+
+.service-list {
+    display: flex;
+    justify-content: space-between;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.service-card {
+    background-color: #151C32;
+    padding: 30px;
+    border: 1px solid #252C48;
+    border-radius: 14px;
+    flex: 1;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.service-card h3 {
+    color: #A78BFA;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: #B8BBD0;
+    font-size: 15px;
+}
+
+.footer {
+    background-color: #101426;
+    padding: 50px 7% 20px;
+    margin-top: 40px;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    padding-bottom: 35px;
+}
+
+.footer-section {
+    flex: 1;
+}
+
+.footer-section h3 {
+    color: #A78BFA;
+    margin-bottom: 18px;
+}
+
+.footer-section p {
+    color: #B8BBD0;
+    margin-bottom: 10px;
+}
+
+.footer-section a {
+    display: block;
+    color: #B8BBD0;
+    margin-bottom: 10px;
+}
+
+.footer-section a:hover {
+    color: #A78BFA;
+}
+
+.footer-bottom {
+    border-top: 1px solid #343B55;
+    padding-top: 20px;
+    text-align: center;
+}
+
+.footer-bottom p {
+    color: #B8BBD0;
+    font-size: 13px;
+}
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 65px 7%;
+    }
+
+    .hero-content {
+        width: 100%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+
+    .service-list {
+        flex-direction: column;
+    }
+
+    .vehicle-text h2 {
+        font-size: 26px;
+    }
+
+    .vehicle-card {
+        height: 320px;
+    }
+
+    .vehicle-info {
+        left: 20px;
+        right: 20px;
+    }
+
+    .section-heading {
+        font-size: 27px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section-container {
+        width: 90%;
+    }
+
+    .nav-links {
+        gap: 10px;
+    }
+
+    .nav-links a {
+        font-size: 13px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .button-primary,
+    .button-secondary {
+        padding: 11px 18px;
+        font-size: 14px;
+    }
+}
